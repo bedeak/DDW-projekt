@@ -1,0 +1,40 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recepty</title>
+
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script src="main.js" defer="defer" type="module"></script>
+    <link rel="stylesheet" href="styles/form.css">
+</head>
+
+<body>
+    <h1 id="recepty">RECEPTY</h1>
+    <section id="app">
+
+        <button @click="hideThat()" v-if="hide==false">Pridať recept</button>
+        <section v-if="hide==true">
+
+            <input type="text" placeholder="nazov" v-model="vpis.nazov" :class="{'error-border':error.nazov}">
+            <input type="text" placeholder="ingrediencie" v-model="vpis.ingrediencie" :class="{'error-border':error.ingrediencie}">
+            <input type="text" placeholder="popis" v-model="vpis.popis" :class="{'error-border':error.popis}">
+            <input type="text" placeholder="obrazok (URL)" v-model="vpis.obrazok" :class="{'error-border':error.obrazok}">
+
+            <button @click="sendTo() ">pridat</button>
+        </section>
+        <section id="karty">
+            <div class="karta" v-for="(item, index) in items" :key="index" :style="{ backgroundImage: 'url(' + item.obrazok + ')' }">
+                <h3 id="nazov">{{ item.nazov }}</h3>
+                <button @click="item.suroviny=!item.suroviny">Ingrediencie</button>
+                <p v-if="item.suroviny==true">{{ item.ingrediencie }}</p>
+                <button @click="item.postup=!item.postup">Postup</button>
+                <p v-if="item.postup==true">{{ item.popis }}</p>
+            </div>
+        </section>
+
+    </section>
+</body>
+
+</html>

@@ -1,0 +1,92 @@
+.karta {
+    border: 5px solid rgb(136, 136, 136);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 4px;
+    display: inline-block;
+    vertical-align: top;
+    width: 40vw;
+    max-width: 40vw;
+    min-width: 40vw;
+    min-height: 40vw;
+    text-align: center;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    background-size: cover;
+    background-position: center;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#app {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#recepty {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 5px solid rgb(136, 136, 136);
+    border-radius: 10px;
+    width: 15vw;
+    box-sizing: border-box;
+    padding: 15px;
+    margin: 5 auto;
+    background-image: radial-gradient(rgb(255, 255, 255) 60%, rgb(236, 236, 236));
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+#karty {
+    max-width: 100vw;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-top: 5px;
+    background-image: radial-gradient(rgb(255, 255, 255) 60%, rgb(236, 236, 236));
+    border-top: 5px solid rgb(136, 136, 136);
+    border-bottom: 5px solid rgb(136, 136, 136);
+}
+
+body {
+    background-image: radial-gradient(rgb(168, 211, 140) 70%, rgb(101, 128, 85));
+}
+
+#nazov {
+    border: 5px solid rgb(136, 136, 136);
+    border-radius: 10px;
+    padding: 20px;
+    background-image: radial-gradient(rgb(255, 255, 255) 60%, rgb(236, 236, 236));
+}
+
+button {
+    background-image: radial-gradient(rgb(255, 255, 255) 60%, rgb(236, 236, 236));
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    border: 2px solid rgb(136, 136, 136);
+    border-radius: 5px;
+}
+
+p {
+    background-image: radial-gradient(rgb(255, 255, 255) 60%, rgb(236, 236, 236));
+    border: 2px solid rgb(136, 136, 136);
+    border-radius: 5px;
+    padding: 20px;
+    text-align: justify;
+}
+
+.error-border {
+    border-style: double;
+    border-color: red;
+    border-width: 5px;
+}
